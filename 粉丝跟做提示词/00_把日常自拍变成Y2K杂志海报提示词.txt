@@ -1,0 +1,40 @@
+# 第 0 步：把日常自拍 / 商品图变成「满屏白边贴纸的 Y2K 杂志海报」提示词
+
+> **为什么要先做这一步？**
+> 普通日常自拍只有「人 + 背景」两层，直接拆图层做 3D 立体感会很平。
+> 先用下方提示词把自拍或商品图改造成「清爽底纹 + 顶部充气金属大字 + 底部条码栏 + 四周带清晰白边且互不粘连的小贴纸」，后面一键拆层和 3D 爆炸效果才会炸裂！
+> **适用工具**：Google Flow（Nano Banana 3）、Gemini、豆包、即梦均直接可用（建议比例选 `3:4` 竖版）。
+
+---
+
+## 一、上传自己的自拍 / 人像照片改造（最推荐 · 复制即用）
+
+### 中文提示词（豆包 / Gemini / Google Flow 通用）
+> 把我上传的这张人像照片，改造成一张 3:4 竖版日韩 Y2K 潮流杂志拼贴封面海报，严格保留图中人物的五官长相与神态。
+> 1. 构图与背景：人物放画面正中央做高清半身特写；背景换成清爽冰蓝色渐变，右侧斜铺一张浅蓝白细密方格纸（底纹干净简洁，方便后续拆图层补底）。
+> 2. 标题与底栏：顶部加超大号银粉镭射 3D 充气金属气泡英文大字「NOVA.26」（带清晰白色外描边）；左上角加深蓝胶囊徽章「MEMBER 01」和粗体标语「PLAY LOUD.」；画面最底边加通栏深蓝条形码杂志信息条「SINCE 2027 · NOVA STUDIO」。
+> 3. 白边装饰贴纸（最关键）：在人物四周放 6 个带清晰白色剪纸描边的独立小贴纸，包括右下角复古按键手机、白色缠绕有线耳机、迷你彩虹 CD、银色立体星星、右上角黑白拍立得自拍卡、左下角白色排期卡「RELEASE 03.10 / 03.24」。所有小贴纸之间必须留出明显透明空隙，互不叠压粘连，画面高清锐利、所有英文拼写准确无乱码。
+
+### English Prompt（Google Flow Nano Banana 3 推荐，文字最稳）
+> Transform my uploaded portrait photo into a 3:4 vertical Y2K Korean/Japanese editorial magazine collage poster while keeping the person's exact facial identity and expression.
+> - Center close-up half-body studio portrait with clean fashion lighting.
+> - Clean background: soft icy baby-blue gradient with a tilted white light-blue fine-grid graph paper sheet on the right side (simple clean background for easy layer extraction).
+> - Top header: giant inflated glossy silver-pink chrome 3D balloon text "NOVA.26" with a crisp white sticker outline; upper-left dark navy pill badge "MEMBER 01" and bold navy slogan "PLAY LOUD."; bottom full-width dark navy barcode editorial footer "SINCE 2027 · NOVA STUDIO".
+> - Surrounding die-cut white-bordered stickers: place 6 distinct isolated stickers around the portrait (lower-right chunky retro keypad phone, coiled white wired earphones, mini holographic CD, metallic silver star, top-right B&W Polaroid inset of the same person, lower-left white card "RELEASE 03.10 / 03.24").
+> - CRITICAL: Leave clear empty spacing between every die-cut sticker so no two stickers overlap or touch each other. Crisp typography, zero garbled text, 2K magazine print quality.
+
+---
+
+## 二、想做 4 张连贯横甩大片？只换这 4 组主道具和标语（连出 4 张！）
+
+把上面提示词里的徽章、标语和核心道具按下面 4 组替换，连出 4 张统一风格海报，丢进本 Skill 就能自动出 21.8 秒四幕 3D 空间穿梭大片：
+1. **第 1 张**：`MEMBER 01 · PLAY LOUD.` ｜ 核心道具：蓝银复古按键手机 + 白色有线耳机 + 彩虹 CD + 银星
+2. **第 2 张**：`MEMBER 02 · PRESS START.` ｜ 核心道具：半透明桃粉复古掌机 + 粉色像素手柄 + 液态银爱心
+3. **第 3 张**：`MEMBER 03 · REWIND IT.` ｜ 核心道具：半透明薄荷绿磁带随身听 + 透明磁带 + 液态银蝴蝶
+4. **第 4 张**：`MEMBER 04 · FLASH ON.` ｜ 核心道具：香芋紫复古卡片数码相机 + `CLICK!` 对话气泡 + 银色心形锁 + 拍立得叠贴
+
+---
+
+## 三、电商商品图 / 探店饮品改造版（带货与小红书封面可用）
+
+> 把我上传的这款产品照片，改造成一张 3:4 竖版潮流杂志拼贴风商业广告海报，严格保持原产品外形与包装文字不变。产品居中放大做主角；背景为清爽浅色渐变拼细密网格纸；顶部加 3D 充气金属大字标题，底边加条形码信息条；产品四周分布 5～6 个带白色剪纸描边的独立小贴纸（如风味原料切片、冰块/配饰、价格/日期标签卡、像素星星与气泡标语）。所有贴纸之间必须留出明显间隙互不粘连，画面通透锐利，无乱码文字。

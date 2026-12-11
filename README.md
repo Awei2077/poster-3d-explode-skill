@@ -37,6 +37,7 @@ poster-3d-explode-skill/
 │   ├── render_poster_3d.mjs                        # 零 npm 依赖 CDP 无头 60fps 3D 视锥渲染器 + 音轨混流
 │   └── synth_y2k_beat.py                           # 免版权 120 BPM Y2K City-Pop / Future-Funk 卡点音乐合成器
 └── 粉丝跟做提示词/
+    ├── 00_把日常自拍变成Y2K杂志海报提示词.txt       # 把日常自拍/商品图一键改成带清晰白边贴纸的 Y2K 杂志海报
     ├── 01_GoogleFlow拆图层提示词.txt                # 中英双语精准提层词 + 豆包国产平替拆层话术
     ├── 02_一句话装Skill并合成60帧大片.txt            # 复制即用的 AI 唤醒与一键合片提示词
     └── 03_自定义节奏与换音乐微调.txt                 # 换自有音乐、改 BPM、改画幅比例微调提示词
