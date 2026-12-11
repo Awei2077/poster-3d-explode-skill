@@ -1,0 +1,75 @@
+====================================================================
+【01】海报拆图层实操指南 + 中英双语精准提层提示词（Google Flow + 豆包国产平替）
+====================================================================
+
+重要铁律（必看）：
+导出的每一张透明底 PNG 图层，必须【100% 保持与原海报一模一样的画布尺寸】，严禁紧贴边缘自动裁切！
+只有画布尺寸一致，3D 引擎在开头 0 秒和结尾吸合时才能做到 0 像素误差严丝合缝！
+
+推荐目录放法（1 张海报或 4 张接力都支持）：
+layers/
+├── poster_01/
+│   ├── L0_bg.png               （纯背景层：人物、大字、所有贴纸全部消除补全）
+│   ├── L1_back.png             （可选·后景层：拍立得底卡、方格衬纸等贴近背景的元素）
+│   ├── L2_subject.png          （居中主体层：高清人像或核心商品，透明底 PNG）
+│   ├── L3_title_ui.png         （标题与版式 UI 层：顶部大字标题 + 角标 + 底部条形码栏，透明底 PNG）
+│   └── L4_front_stickers.png   （前景贴纸层：所有互不重叠的白边装饰小贴纸放这一张里即可，引擎会自动切碎让它们各自独立漂浮！）
+├── poster_02/ ...
+├── poster_03/ ...
+└── poster_04/ ...
+
+
+--------------------------------------------------------------------
+路线 A：Google Flow（https://flow.google.com）Nano Banana 3 零视频积分拆层
+--------------------------------------------------------------------
+1. 打开 https://flow.google.com 新建项目，上传你的平面海报（如 poster_01.png ~ poster_04.png）。
+2. 点中图片 -> 点击 Edit（进入 Nano Banana 3 图像编辑器）-> 点击【Layer Decomposition / 提取图层】。
+   - 如果一键自动拆层已经把背景、主体、标题、贴纸分得很干净，直接逐层下载放进 layers/poster_01/ 即可（甚至不用改文件名，Skill 会自动识别哪张是背景、哪张是人、哪张是大字、哪张是贴纸！）。
+   - 如果自动拆层的背景还有残影，或者某层没分干净，直接以【原始海报】为输入，复制下面对应的精准提示词定向提取单层（英文版在 Nano Banana 3 里最稳）：
+
+【1. L0_bg.png · 纯净无残影背景补底提示词】
+[English Prompt - 推荐复制]
+Remove the center subject/person, the top large title typography, all badges/slogans, the bottom barcode footer bar, and ALL die-cut stickers completely. Seamlessly inpaint and reconstruct the clean empty background texture and gradient underneath. Keep the exact original canvas size, framing, and lighting. Zero leftover shadows, zero ghost edges, zero text.
+
+[中文提示词]
+完全消除画面中央的人物主体、顶部大标题文字、角标标语、底部条形码信息栏以及四周全部白边贴纸。无缝补全被遮挡的完整背景渐变与底纹肌理。严格保持原画布尺寸与光影一致，零残影、零残留边框、零残留文字。
+
+
+【2. L2_subject.png · 居中人物/核心主体层提取词】
+[English Prompt - 推荐复制]
+Layer extraction: Isolate ONLY the main center portrait subject in its EXACT original pixel position on a 100% transparent background. Cleanly remove the background, top title text, bottom footer bar, and all surrounding die-cut stickers. If any sticker slightly overlaps the subject's edge or shoulder, cleanly reconstruct that tiny occluded contour. Preserve crisp natural hair strands and exact original canvas dimensions.
+
+[中文提示词]
+图层提取：仅抠出画面正中央的人物/核心主体（含自然发丝与完整肩颈衣领轮廓），输出 100% 透明底 PNG。彻底清除背景、顶部大标题、底部信息条及四周所有贴纸；若贴纸轻微遮挡主体边缘，顺手补齐完整轮廓。严格保持原图画布尺寸与精确像素坐标不偏移。
+
+
+【3. L3_title_ui.png · 顶部大标题 + 版式角标 + 底部条码栏提取词】
+[English Prompt - 推荐复制]
+Layer extraction: Isolate ONLY the editorial typography and UI frame elements in their EXACT original pixel positions on a 100% transparent background: the large top title lettering, corner badge/slogan text, and the bottom editorial barcode footer bar. Remove the center subject, background, and all die-cut object stickers. Keep razor-sharp typography edges and exact original canvas dimensions.
+
+[中文提示词]
+图层提取：仅提取海报版式大字与杂志 UI 框架元素，输出 100% 透明底 PNG，包括：顶部主标题大字、角落胶囊徽章与标语文字、底部通栏条形码信息条。清除背景、中央主体及所有装饰贴纸，保持原图画布尺寸、精确像素坐标与锐利文字边缘。
+
+
+【4. L4_front_stickers.png · 前景多贴纸一次性提取词（自动切碎用）】
+[English Prompt - 推荐复制]
+Layer extraction: Isolate ONLY the foreground die-cut decorative stickers and prop cards in their EXACT original pixel positions on a 100% transparent background (retro gadget props, mini icons, schedule/tag cards, speech bubbles). Remove the background, main center subject, top main title, and bottom footer bar. Keep crisp sticker borders cleanly separated with transparent gaps between every sticker, preserving exact original canvas dimensions.
+
+[中文提示词]
+图层提取：仅提取前景白边装饰贴纸、复古小道具贴纸与标签小卡，输出 100% 透明底 PNG。清除背景、中央人物主体、顶部主标题与底部通栏信息条。保留清晰贴纸白边，并确保各贴纸之间留有透明间隙，保持原图画布尺寸与精确像素坐标不变。
+
+
+--------------------------------------------------------------------
+路线 B：国内零门槛免费平替（豆包网页版/App + 醒图 / Photopea 在线 PS）
+--------------------------------------------------------------------
+1. 做纯背景层（L0_bg.png）：
+   打开豆包 -> 上传海报原图 -> 点「AI 改图」或「消除笔」-> 直接粘贴上面【1. L0_bg.png 中文提示词】，把人物、大字和贴纸全部抹干净补齐背景，下载保存为 L0_bg.png。
+
+2. 做人物主体层（L2_subject.png）：
+   用豆包「抠图」或醒图/Photopea「智能抠主体」导出透明底 PNG（注意检查导出的图片宽高是否和原图一致；如果被裁小了，丢进免费在线网页 https://www.photopea.com 按原海报尺寸对齐放回原位导出）。
+
+3. 做标题层（L3_title_ui.png）与前景贴纸层（L4_front_stickers.png）：
+   - 方法 ①（豆包绿幕提层法）：在豆包「AI 改图」上传原图，发指令：
+     「只保留画面中的【顶部大字标题和底部条形码栏】（或【四周所有白边小贴纸】），把其余所有背景和人物全部替换成纯绿色 #00FF00 纯平色块，严格保持原位置和原图尺寸不变。」
+     下载后直接让你的 AI 编程工具用 Python 帮把 #00FF00 纯绿底转成透明底 PNG！
+   - 方法 ②（Photopea 30 秒快抠法）：如果海报上的贴纸自带清晰白边，打开 https://www.photopea.com 拖入原海报，用「对象选择工具 / 魔棒」点中各个白边贴纸，Ctrl+J 复制到新透明图层，隐藏原图后直接【文件 -> 导出为 -> PNG】，一张 L4_front_stickers.png 就齐活了！

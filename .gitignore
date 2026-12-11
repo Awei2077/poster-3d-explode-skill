@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+_build/
+output/
+*.mp4
+*.wav
